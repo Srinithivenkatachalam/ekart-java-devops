@@ -31,7 +31,7 @@ pipeline {
                 withSonarQubeEnv('SonarQube') {
                     sh '''
                     mvn org.sonarsource.scanner.maven:sonar-maven-plugin:3.11.0.3922:sonar \
-                    -Dsonar.projectKey=ekart-devops-app \
+                    -Dsonar.projectKey=ekart-java-devops \
                     -Dsonar.projectName=Ekart-SkinCare-Store
                     '''
                 }
